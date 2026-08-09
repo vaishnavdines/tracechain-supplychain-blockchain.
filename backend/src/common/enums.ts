@@ -1,0 +1,48 @@
+export enum UserRole {
+  ADMIN = 'ADMIN',
+  ORG_ADMIN = 'ORG_ADMIN',
+  OPERATOR = 'OPERATOR',
+  VIEWER = 'VIEWER',
+}
+
+export enum OrganizationType {
+  SUPPLIER = 'SUPPLIER',
+  MANUFACTURER = 'MANUFACTURER',
+  DISTRIBUTOR = 'DISTRIBUTOR',
+  WAREHOUSE = 'WAREHOUSE',
+  RETAILER = 'RETAILER',
+}
+
+export enum BatchStatus {
+  ACTIVE = 'ACTIVE',
+  SPLIT = 'SPLIT',
+  CONSUMED = 'CONSUMED',
+  RECALLED = 'RECALLED',
+  AFFECTED = 'AFFECTED',
+}
+
+export enum TransferStatus {
+  PENDING = 'PENDING',
+  ACCEPTED = 'ACCEPTED',
+  REJECTED = 'REJECTED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum EventType {
+  CREATED = 'CREATED',
+  HARVESTED = 'HARVESTED',
+  PROCESSED = 'PROCESSED',
+  PACKAGED = 'PACKAGED',
+  SHIPPED = 'SHIPPED',
+  RECEIVED = 'RECEIVED',
+  STORED = 'STORED',
+  INSPECTED = 'INSPECTED',
+  QUALITY_CHECK = 'QUALITY_CHECK',
+}
+
+export enum RecallSeverity {
+  LOW = 'LOW',
+  MEDIUM = 'MEDIUM',
+  HIGH = 'HIGH',
+  CRITICAL = 'CRITICAL',
+}
